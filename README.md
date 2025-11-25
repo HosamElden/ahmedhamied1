@@ -42,8 +42,8 @@ A modern, full-featured real estate marketplace built with React and Vite, suppo
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/HosamElden/ahmedhamied.git
-cd ahmedhamied
+git clone https://github.com/HosamElden/ahmedhamied1.git
+cd ahmedhamied1
 ```
 
 2. Install dependencies:
